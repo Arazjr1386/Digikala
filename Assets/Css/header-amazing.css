@@ -1,0 +1,27 @@
+.header-amazing-phone{
+    width: 100%;
+    height: 64px;
+    padding: 16px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(214, 46, 79);
+    position: sticky;
+    top: 0;
+    /* margin-bottom: 50px; */
+    z-index: 99999;
+}
+
+
+.header-amazing-phone a{
+    width: 24px;
+    height: 24px;
+    justify-self: start;
+}
+
+@media (min-width:1024px) {
+    .header-amazing-phone{
+        display: none;
+    }   
+}

@@ -1,0 +1,505 @@
+/* ---------- نوار مرتب‌سازی ---------- */
+.sort-amazing-list li {
+    list-style: none;
+    font-size: 13px;
+    color: #81858b;
+    cursor: pointer;
+}
+.sort-amazing-list li.active {
+    color: #ef394e;
+    font-weight: bold;
+}
+
+/* ---------- ستون فیلترها ---------- */
+.listing-amazing {
+    background: #fff;
+}
+
+.filters-amazing {
+    padding: 16px 20px;
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    max-height: 100vh;
+    overflow-y: auto;
+}
+
+.filters-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 16px;
+    color: #23254e;
+}
+
+.filter-item {
+    padding: 14px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.filter-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: bold;
+    color: #23254e;
+}
+
+.chev {
+    width: 8px;
+    height: 8px;
+    border-left: 2px solid #81858b;
+    border-bottom: 2px solid #81858b;
+    transform: rotate(-45deg);
+}
+
+.chip {
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+.chip-blue   { background: #0c1ce0; color: #fff; }
+.chip-yellow { background: #ffc107; color: #23254e; }
+
+.form-check-input:checked {
+    background-color: #ef394e;
+    border-color: #ef394e;
+}
+
+/* ---------- گرید محصولات ---------- */
+.products-grid {
+    border-top: 1px solid #f0f0f1;
+}
+
+.product-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+    background: #fff;
+    border-bottom: 1px solid #f0f0f1;
+    border-left: 1px solid #f0f0f1;
+    transition: box-shadow 0.2s;
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+    position: relative;
+    z-index: 1;
+}
+
+.product-card-tag {
+    font-size: 12px;
+    font-weight: bold;
+    color: #ef394e;
+    text-align: right;
+}
+
+.product-card-img img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    display: block;
+}
+
+.product-card-title {
+    font-size: 12px;
+    line-height: 2;
+    color: #23254e;
+    margin: 0;
+    min-height: 48px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.product-card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    min-height: 22px;
+}
+
+.rating { color: #424750; }
+.rating::first-letter { color: #fbc02d; }
+
+.seller { color: #a1a3a8; }
+
+.fast-badge {
+    background: #0c1ce0;
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 4px;
+}
+
+.product-card-price {
+    margin-top: auto;
+}
+
+.price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.price-now {
+    font-size: 15px;
+    font-weight: bold;
+    color: #23254e;
+}
+.price-now small {
+    font-size: 11px;
+    font-weight: normal;
+}
+
+.discount {
+    background: #ef394e;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 1px 8px;
+    border-radius: 20px;
+}
+
+.price-old {
+    display: block;
+    font-size: 12px;
+    color: #c0c2c5;
+    text-align: left;
+}
+
+.product-card-timer {
+    font-size: 12px;
+    font-weight: bold;
+    color: #ef394e;
+    text-align: right;
+}
+
+.mlist{
+    display: none;
+}
+
+/* ---------- نوار مرتب‌سازی ---------- */
+.sort-amazing {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 16px;
+    background: #fff;
+    border-bottom: 1px solid #e0e0e2;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.sort-amazing-title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #424750;
+}
+
+.sort-amazing-list {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.sort-amazing-list li {
+    font-size: 13px;
+    color: #81858b;
+    cursor: pointer;
+}
+
+.sort-amazing-list li.active {
+    color: #ef394e;
+    font-weight: bold;
+}
+
+.sort-amazing-count {
+    margin-right: auto; /* در RTL به سمت چپ می‌رود */
+    font-size: 12px;
+    color: #a1a3a8;
+    display: none; /* در موبایل مخفی */
+}
+
+/* ---------- ساختار کلی لیست ---------- */
+.listing-amazing {
+    display: block;
+    background: #fff;
+}
+
+/* ---------- ستون فیلترها ---------- */
+.filters-amazing {
+    display: none; /* در موبایل مخفی */
+    padding: 16px 20px;
+    position: sticky;
+    top: 0;
+    align-self: start;
+    max-height: 100vh;
+    overflow-y: auto;
+}
+
+.filters-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 0 16px;
+    color: #23254e;
+}
+
+.filter-item {
+    padding: 14px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.filter-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #23254e;
+}
+
+.filter-sub {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    color: #a1a3a8;
+}
+
+.filter-chips {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.chev {
+    flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    border-left: 2px solid #81858b;
+    border-bottom: 2px solid #81858b;
+    transform: rotate(-45deg);
+}
+
+.chip {
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+.chip-blue   { background: #0c1ce0; color: #fff; }
+.chip-yellow { background: #ffc107; color: #23254e; }
+
+/* ---------- سوئیچ (toggle) بدون JS ---------- */
+.switch {
+    position: relative;
+    flex-shrink: 0;
+    display: inline-block;
+    width: 40px;
+    height: 22px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background: #e0e0e2;
+    border-radius: 22px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    width: 16px;
+    height: 16px;
+    background: #fff;
+    border-radius: 50%;
+    transition: transform 0.2s;
+}
+
+.switch input:checked + .slider {
+    background: #ef394e;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(-18px); /* در RTL به سمت چپ می‌رود */
+}
+
+/* ---------- گرید محصولات ---------- */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border-top: 1px solid #f0f0f1;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+    background: #fff;
+    border-bottom: 1px solid #f0f0f1;
+    border-left: 1px solid #f0f0f1;
+    transition: box-shadow 0.2s;
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+    position: relative;
+    z-index: 1;
+}
+
+.product-card-tag {
+    font-size: 12px;
+    font-weight: bold;
+    color: #ef394e;
+}
+
+.product-card-img img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    display: block;
+}
+
+.product-card-title {
+    font-size: 12px;
+    line-height: 2;
+    color: #23254e;
+    margin: 0;
+    min-height: 48px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.product-card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+    min-height: 22px;
+}
+
+.rating { color: #424750; }
+.rating::first-letter { color: #fbc02d; }
+
+.seller { color: #a1a3a8; }
+
+.fast-badge {
+    background: #0c1ce0;
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 4px;
+}
+
+.product-card-price {
+    margin-top: auto;
+}
+
+.price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.price-now {
+    font-size: 15px;
+    font-weight: bold;
+    color: #23254e;
+}
+
+.price-now small {
+    font-size: 11px;
+    font-weight: normal;
+}
+
+.discount {
+    background: #ef394e;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 1px 8px;
+    border-radius: 20px;
+}
+
+.price-old {
+    display: block;
+    font-size: 12px;
+    color: #c0c2c5;
+    text-align: left;
+}
+
+.product-card-timer {
+    font-size: 12px;
+    font-weight: bold;
+    color: #ef394e;
+}
+
+/* ---------- Breakpoint 1024 ---------- */
+@media (min-width: 1024px) {
+    body {
+        padding-bottom: 0;
+    }
+
+    .bottom-nav-phone {
+        display: none;
+    }
+
+    .sort-amazing {
+        padding: 14px 24px;
+    }
+
+    .sort-amazing-count {
+        display: block;
+    }
+
+    .listing-amazing {
+        display: grid;
+        grid-template-columns: 280px 1fr; /* ستون اول در RTL سمت راست است */
+        align-items: start;
+        padding: 0 16px;
+    }
+
+    .filters-amazing {
+        display: block;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .product-card {
+        padding: 16px;
+    }
+}
+
+@media (min-width: 1400px) {
+    .products-grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}

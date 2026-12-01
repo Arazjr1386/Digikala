@@ -1,0 +1,167 @@
+.location-section {
+    width: 100%;
+    margin-top: 16px;
+    height: fit-content;
+    background-image: linear-gradient(225deg, rgb(255, 249, 229));
+    display: flex;
+    border-radius: 8px;
+    flex-flow: column nowrap;
+    padding-bottom: 15px;
+}
+
+.upside2{
+    padding: 20px 16px 12px;
+    height: 56px;
+}
+
+
+.upside2 img{
+    width: 81px;
+    height: 24px;
+}
+
+.upside2 span{
+    font-size: 16px;
+    font-weight: 700;
+    font-family: digi;
+    margin-right: 5px;
+}
+
+.location-section .downside2{
+    width: 100%;
+    height: 314px;
+    display: flex;
+    flex-flow: column nowrap;
+    background-image: linear-gradient(225deg, rgb(255, 249, 229));
+    align-items: center;
+}
+
+.location-section .downside2 .location-wanter{
+    width: 92%;
+    height: 54px;
+    /* margin: 0 12px 10px 12px; */
+    background-color: rgb(254, 237, 208);
+    padding: 10px 12px;
+    border-radius: 10px;
+}
+
+.location-wanter1-1{
+    display: flex;
+    width: 100%;
+    height: 22px;
+    /* display: flex; */
+}
+
+.location-wanter1-1 p{
+    font-size: 12px;
+    font-family: digi;
+    /* align-items: center; */
+    margin: 0;
+}
+
+.location-wanter1-1-1{
+    display: none;
+}
+
+.location-wanter1-2{
+    display: flex;
+    width: 100%;
+    height: 24px;
+    padding: 5px 12px;
+    justify-content: end;
+    align-items: end;
+    flex-flow: row nowrap;
+
+
+}
+
+.location-wanter1-2>span{
+    margin-bottom: 5px;
+    font-family: digi;
+    font-size: 12px;
+    color: #f57f17;
+}
+
+.location-swipper{
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    opacity: 0.3;
+}
+
+.location-swipper .swiper-wrapper .swiper-slide{
+    height: 220px;
+    width: 114px;
+    padding: 8px;
+    flex-flow: column nowrap;
+    justify-content: space-around;
+    background-color: #fff;
+    padding: 0 8px 8px 8px;
+    display: flex;
+}
+
+.location-swipper .swiper-wrapper .swiper-slide img{
+    width: 100%;
+    height: 114px;
+    object-fit: contain;
+}
+
+.location-swipper .swiper-wrapper .swiper-slide h2{
+    width: 100%;
+    height: 40px;
+    font-size: 12px;
+    font-family: digi;
+    color: #424242;
+    margin: 0;
+    text-align: start;
+    font-weight: 700;
+}
+
+@media (min-width: 1024px) {
+    .location-section{
+        width: 70%;
+        margin: 16px auto;
+        max-width: 1304px;
+        min-width: 1024px;
+        padding: 20px 0;
+    }
+
+    .location-wanter1-2{
+        display: none;
+    }
+
+    .location-wanter1-1-1{
+        display: flex;
+        width: 70%;
+        justify-content: end;
+
+
+    }
+    .location-wanter1-1{
+        align-items: center;
+    }
+
+    .location-wanter1-1 p{
+        font-size: 14px;
+    }
+
+    .location-wanter1-1 span{
+        display: inline-block;
+        color: #f57f17;
+        font-size: 14px;
+        font-family: digi;
+    }
+
+    .location-swipper .swiper-wrapper .swiper-slide{
+        height: 280px;
+        padding: 24px;
+    }
+
+    .location-swipper .swiper-wrapper .swiper-slide h2{
+        font-size: 14px;
+    }
+
+    .location-swipper .swiper-wrapper .swiper-slide img{
+        height: 164px;
+    }
+}

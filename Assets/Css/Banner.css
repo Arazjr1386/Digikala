@@ -1,0 +1,73 @@
+@media (max-width: 1023px) {
+    .Banner{
+    width: 100%;
+    height: 180px;
+    margin-top: 10px;
+    background-attachment: scroll;
+}
+
+.Banner-Slider{
+    background-color: #fff !important;
+}
+
+.Banner-Slider img{
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.Banner2{
+    display: none;
+}
+}
+
+
+
+@media (min-width: 1024px) {
+    .Banner{
+        display: none;
+        width: 100%;
+        height: 400px;
+    }
+
+    .Banner-Slider2{
+        object-fit: contain;
+    }
+
+    .Banner2{
+        width: 100%;
+        height: 400px;
+        margin-top: 10px;
+    }
+
+    .swiper-button-prev , .swiper-button-next{
+        background-color: #fff;
+        border-radius: 50%;
+    }
+
+    .swiper-button-next svg , .swiper-button-prev svg{
+        width: 16px !important;
+        height: 20px !important;
+        color: #3b3b3b;
+    }
+
+    .swiper-button-next{
+        display: none;
+        left: 92% !important;
+        top: 90% !important;
+        transition: 1000ms;
+    }
+
+    .swiper-button-prev{
+        right: 3% !important;
+        top: 90% !important;
+        display: none;
+        transition: 1000ms;
+    }
+
+    .Banner2:hover .swiper-button-next{
+        display: flex;
+    }
+    .Banner2:hover .swiper-button-prev{
+        display: flex;
+    }
+}

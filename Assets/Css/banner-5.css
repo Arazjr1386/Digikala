@@ -1,0 +1,33 @@
+.banner-5{
+    width: 100%;
+    min-height: 0;
+    max-height: 795px;
+    display: flex;
+    flex-flow: column nowrap;
+    margin-top: 24px;
+    gap: 10px;
+}
+
+.banner-5-img{
+    width: 95%;
+    margin: 0 auto;
+
+}
+
+.banner-5-img img{
+    width: 100%;
+    object-fit: contain;
+    border-radius: 10px;
+    /* margin-top: 10px; */
+}
+
+@media (min-width: 1024px) {
+    .banner-5{
+        width: 70%;
+        min-width: 1024px;
+        flex-flow: row nowrap;
+        margin: 24px auto;
+        min-height: 200px;
+        max-height: 257px;
+    }
+}

@@ -1,0 +1,117 @@
+.off-amazing{
+    width: 100%;
+    height: 242px;
+    display: flex;
+    flex-flow: column nowrap;
+    background-color: rgb(214, 46, 79);;
+    padding-bottom: 16px;
+    /* margin-top: 100px; */
+}
+
+
+
+.off-amazing-upper{
+    width: 100%;
+    height: 54px;
+    padding: 16px 16px 14px 16px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.off-amazing-upper span{
+    color: white;
+    font-family: digi;
+    font-size: 16px;
+}
+
+.off-amazing-down{
+    width: 100%;
+    height: 173px;
+    display: flex !important;
+    flex-flow: row nowrap !important;
+}
+
+.off-amazing-swiper{
+    width: 100% !important;
+    display: flex !important;
+    flex-flow: row nowrap !important;
+}
+
+.off-amazing-swiper .swiper-slide{
+    display: flex !important;
+    flex-flow: row nowrap !important;
+    padding: 16px;
+    border-radius: 5px;
+    background-color: #fff;
+    gap: 15px;
+    justify-content: start;
+    
+}
+
+.off-amazing-img{
+    width: 112px;
+    height: 112px;
+    align-self: start;
+}
+
+.off-amazing-tag{
+    display: flex;
+    flex-flow: column nowrap;
+    width: 100%;
+    height: 100%;
+}
+
+.off-amazing-tag p{
+    font-family: digi;
+    font-size: 12px;
+    height: 83px;
+    align-self: start;
+    text-align: start;
+    width: 100%;
+}
+
+.off-amazing-tag .price1 {
+    width: 100%;
+    height: 25px;
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 10px;
+    justify-content: end;
+}
+
+.off-amazing-tag .price1>span{
+    font-size: 14px;
+
+}
+
+.off-amazing-tag .price>span {
+    font-size: 16px;
+    color: #23254E;
+    font-weight: 700;
+    text-align: end;
+    max-height: 24px;
+}
+
+.banner-amazing{
+    display: none;
+}
+
+@media (min-width:1024px) {
+    .banner-amazing{
+        width: 100%;
+        height: 64px;
+        background-color: rgb(214, 46, 79);;
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .off-amazing{
+        width: 85%;
+        border-radius: 10px;
+        margin: 0 auto;
+        padding-right: 15px;
+        min-width: 1024px;
+    }
+}

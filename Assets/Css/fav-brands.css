@@ -1,0 +1,91 @@
+.fav-brands {
+    width: 100%;
+    height: 190px;
+    display: flex;
+    flex-flow: column nowrap;
+    margin-top: 24px;
+}
+
+.fav-brands-head {
+    width: 100%;
+    height: 56px;
+    padding: 20px 16px 12px 16px;
+    font-size: 16px;
+    font-family: digi;
+    font-weight: 700;
+}
+
+.fav-brands-swiper {
+    width: 100%;
+    height: 124px;
+    /* margin-right: 15px; */
+}
+
+.fav-brands .fav-brands-swiper .swiper-wrapper .swiper-slide {
+    height: 100%;
+    width: 90px;
+    display: flex;
+    flex-flow: column nowrap;
+    border: 1px #b4b2b2 solid;
+    background-color: #fff;
+    border-radius: 10px;
+    justify-content: start;
+    overflow: hidden;
+}
+
+.fav-brands-img {
+    width: 90px;
+    height: 90px;
+    padding: 6px;
+    background-color: #f0f0f1;
+}
+
+.fav-brands-img img {
+    background-color: none;
+    color: none;
+    background-image: none;
+    object-fit: contain;
+    width: 78px;
+    height: 78px;
+}
+
+.fav-brands-title {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    font-size: 11px;
+    font-family: digi;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (min-width: 1024px) {
+    .fav-brands {
+        width: 70%;
+        height: 220px;
+        min-width: 1024px;
+        border: solid 1px #b4b2b2;
+        margin: 24px auto;
+        border-radius: 10px;
+        padding-bottom: 24px;
+    }
+
+
+    .fav-brands-swiper {
+        width: 100%;
+        height: 124px;
+    }
+
+    .fav-brands .fav-brands-swiper .swiper-wrapper .swiper-slide {
+        /* width: 90px; */
+        height: 100%;
+
+    }
+
+
+    .fav-brands-img {
+        background-color: #fff;
+    }
+
+}

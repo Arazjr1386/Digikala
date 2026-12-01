@@ -1,0 +1,182 @@
+/* ---------- شگفت‌انگیزهای رو به اتمام ---------- */
+.ending-amazing {
+    position: relative;
+    margin: 16px;
+    padding: 16px 0;
+    background: #fff;
+    border: 1px solid #e0e0e2;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.ending-amazing-head {
+    padding: 0 16px 12px;
+}
+
+.ending-amazing-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #23254e;
+    border-bottom: 2px solid #ef394e;
+}
+
+.ending-amazing-swiper {
+    position: relative;
+}
+
+.ending-amazing-swiper .swiper-slide {
+    width: 200px !important;
+    height: auto;
+    border-left: 1px solid #f0f0f1 !important;
+    background-color:  white !important;
+}
+
+/* کارت */
+.ending-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    height: 100%;
+    padding: 12px;
+}
+
+.ending-card-tag {
+    font-size: 12px;
+    font-weight: bold;
+    color: #ef394e;
+}
+
+.ending-card-img img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    display: block;
+    border-radius: 6px;
+}
+
+.ending-card-title {
+    margin: 0;
+    font-size: 12px;
+    line-height: 2;
+    color: #23254e;
+    min-height: 48px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.ending-card-badge span {
+    display: inline-block;
+    background: #0c1ce0;
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 4px;
+}
+
+.ending-card-stock {
+    margin: 0;
+    font-size: 11px;
+    color: #ef394e;
+}
+
+.ending-card-price {
+    margin-top: auto;
+}
+
+.ending-card-price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ending-card-now {
+    font-size: 15px;
+    font-weight: bold;
+    color: #23254e;
+}
+
+.ending-card-now small {
+    font-size: 11px;
+    font-weight: normal;
+}
+
+.ending-card-off {
+    background: #ef394e;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 1px 8px;
+    border-radius: 20px;
+}
+
+.ending-card-price del {
+    display: block;
+    font-size: 12px;
+    color: #c0c2c5;
+    text-align: left;
+}
+
+/* نوار فروش */
+.ending-card-progress {
+    height: 4px;
+    background: #e0e0e2;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.ending-card-progress div {
+    height: 100%;
+    background: #ef394e;
+    border-radius: 4px;
+}
+
+.ending-card-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11px;
+}
+
+.ending-card-sold {
+    color: #a1a3a8;
+}
+
+.ending-card-timer {
+    font-weight: bold;
+    color: #ef394e;
+}
+
+/* دکمه‌های قبلی / بعدی (فقط دسکتاپ) */
+.ending-amazing-next,
+.ending-amazing-prev {
+    display: none;
+    width: 36px;
+    height: 36px;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    color: #424750;
+}
+
+.ending-amazing-next::after,
+.ending-amazing-prev::after {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* @media (min-width: 1024px) {
+    .ending-amazing {
+        margin: 24px;
+    }
+
+    .ending-amazing-next,
+    .ending-amazing-prev {
+        display: flex;
+    }
+} */

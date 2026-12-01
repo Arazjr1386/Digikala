@@ -1,0 +1,46 @@
+.banner3{
+    width: 95%;
+    height: fit-content;
+    /* background-color: yellow; */
+    margin: 20px 16px 16px 0;
+    display: flex;
+    flex-flow: column wrap;
+    row-gap: 10px;
+}
+
+.banner3-1{
+    width: 100%;
+    height: 100%;
+}
+
+.banner3-1 img{
+    width: 49%;
+    height: 116px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+@media (min-width: 1024px) {
+    .banner3{
+        display: none;
+        width: 70%;
+        flex-flow: row nowrap;
+        margin: 24px auto;
+        /* padding: 16px; */
+    }
+
+    .banner3-1{
+        display: flex;
+        flex-flow: row nowrap;
+        /* justify-content: space-between; */
+    }
+
+    .banner3-1 img{
+        width: 314px;
+        min-width: 236px;
+        height: 235px;
+        min-height: 180px;
+        margin-right: 15px;
+    }
+}
